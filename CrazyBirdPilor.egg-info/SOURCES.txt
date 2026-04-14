@@ -1,0 +1,5 @@
+setup.py
+CrazyBirdPilor.egg-info/PKG-INFO
+CrazyBirdPilor.egg-info/SOURCES.txt
+CrazyBirdPilor.egg-info/dependency_links.txt
+CrazyBirdPilor.egg-info/top_level.txt
